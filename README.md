@@ -10,6 +10,12 @@ A 3D companion for Android and Windows by Ananth. Tap Miko to wave, pat her head
 
 **Support the developer:** Follow [@kiyanagi.miko on Instagram](https://www.instagram.com/kiyanagi.miko/) for new Miko posts.
 
+## Voice preview 1.7
+
+[Listen to 108 new Japanese replies](VOICES.md) with English captions. Miko now has 159 prerecorded clips. Choose **Talk → More replies** on Android or **Voice topics** in the Windows right-click menu. Try each topic six times. The Android overlay also cycles through eight lines per supported app for Discord, Instagram, YouTube and X.
+
+The preview installs separately from stable and shares the Motion preview package. Automatic updates are disabled for this preview.
+
 ## Android 1.5
 
 **Talk** has six conversations and three different replies per topic. Try **Miss me?**, **You’re cute**, **Tea time**, **Study with me**, **Let’s play** and **I’m tired**. Try three quick taps for a pout, hold still for a shy response, or pat Miko’s head for one of four reactions. This version includes 51 prerecorded clips in Japanese.
