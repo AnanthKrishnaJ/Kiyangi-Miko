@@ -2,11 +2,19 @@
 
 A 3D companion for Android and Windows by Ananth. Tap Miko to wave, pat her head, or try one of her Japanese voice reactions.
 
-[**Android 1.4 APK**](https://github.com/AnanthKrishnaJ/Kiyangi-Miko/releases/download/v1.4.0/Kiyangi-Miko-1.4.apk) · [Android ZIP](https://github.com/AnanthKrishnaJ/Kiyangi-Miko/releases/download/v1.4.0/Kiyangi-Miko-Android-1.4.zip) · [Windows x64 ZIP](https://github.com/AnanthKrishnaJ/Kiyangi-Miko/releases/download/v1.4.0/Miko-Voice-Windows.zip) · [All releases](https://github.com/AnanthKrishnaJ/Kiyangi-Miko/releases)
+[**Android 1.5 APK**](https://github.com/AnanthKrishnaJ/Kiyangi-Miko/releases/download/v1.5.0/Kiyangi-Miko-1.5.apk) · [Android ZIP](https://github.com/AnanthKrishnaJ/Kiyangi-Miko/releases/download/v1.5.0/Kiyangi-Miko-Android-1.5.zip) · [Windows x64 ZIP](https://github.com/AnanthKrishnaJ/Kiyangi-Miko/releases/download/v1.4.0/Miko-Voice-Windows.zip) · [All releases](https://github.com/AnanthKrishnaJ/Kiyangi-Miko/releases)
 
-<img src="seat.png" alt="Miko sitting with a lavender blanket" width="230"> <img src="stand.png" alt="Miko standing" width="230">
+<img src="phone390.png" alt="Talk controls in portrait" width="235"> <img src="seat.png" alt="Miko sitting with a lavender blanket" width="230"> <img src="stand.png" alt="Miko standing" width="230">
 
-## Android 1.4
+## Android 1.5
+
+**Talk** has six conversations and three different replies per topic. Try **Miss me?**, **You’re cute**, **Tea time**, **Study with me**, **Let’s play** and **I’m tired**. Try three quick taps for a pout, hold still for a shy response, or pat Miko’s head for one of four reactions. This version includes 51 prerecorded clips in Japanese.
+
+[Listen to five of the new replies](Miko-Tsundere.mp3) · VOICEVOX:四国めたん
+
+On 1.4, open **Controls → Updates → Check now**. Phone layout changes separate dialogue from the controls, reserve space for Android system bars, and let the name editor scroll when the keyboard is open.
+
+### Getting started
 
 Install the APK on Android 8 or newer with WebGL 2 and an up-to-date Android System WebView. If you use the ZIP, extract it first. Existing users can install over the previous signed build.
 
