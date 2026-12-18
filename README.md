@@ -1,4 +1,4 @@
-# Kiyangi Miko
+# Kiyanagi Miko
 
 A 3D companion for Android and Windows by Ananth. Tap Miko to wave, pat her head, or try one of her Japanese voice reactions.
 
@@ -6,7 +6,7 @@ A 3D companion for Android and Windows by Ananth. Tap Miko to wave, pat her head
 
 <img src="phone390.png" alt="Talk controls in portrait" width="235"> <img src="seat.png" alt="Miko sitting with a lavender blanket" width="230"> <img src="stand.png" alt="Miko standing" width="230">
 
-**This is the public download repository.** The latest stable Android version is **1.5**. The Windows ZIP above is the existing portable build, without the new updater.
+**This is the public download repository.** The latest stable Android version is **1.5**. Older installer labels, filenames and repository links retain their original spelling. The Windows ZIP above is the existing portable build, without the new updater.
 
 **Support the developer:** Follow [@kiyanagi.miko on Instagram](https://www.instagram.com/kiyanagi.miko/) for new Miko posts.
 
