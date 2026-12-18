@@ -11,5 +11,5 @@ for row in Path('checksums.txt').read_text().splitlines():
  if h.hexdigest()!=digest:raise ValueError(name)
  with zipfile.ZipFile(name) as z:
   if z.testzip():raise ValueError(name)
-with zipfile.ZipFile('Kiyangi-Miko-Android-1.4.zip','w') as z:
- z.write('Kiyangi-Miko-1.4.apk')
+with zipfile.ZipFile('Kiyangi-Miko-Android-1.5.zip','w') as z:
+ z.write('Kiyangi-Miko-1.5.apk')

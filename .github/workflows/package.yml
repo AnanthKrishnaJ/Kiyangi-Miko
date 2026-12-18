@@ -1,4 +1,4 @@
-name: Package Kiyangi Miko 1.4
+name: Package Kiyangi Miko 1.5
 on:
   push:
     branches: [packages]
@@ -17,4 +17,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create v1.4.0 --target main --title "Kiyangi Miko 1.4 • Android" --notes "Seated pose, floating controls, optional window docking and signed update downloads on Android. Includes the earlier Windows companion. Voice credit — VOICEVOX:四国めたん. Model by Ananth." Kiyangi-Miko-1.4.apk Kiyangi-Miko-Android-1.4.zip Miko-Voice-Windows.zip
+          gh release create v1.5.0 --target main --title "Kiyangi Miko 1.5 • Android" --notes "24 new tsundere lines, six conversation topics, long press and triple tap reactions, and phone layout fixes. Voice credit — VOICEVOX:四国めたん. Model by Ananth." Kiyangi-Miko-1.5.apk Kiyangi-Miko-Android-1.5.zip
