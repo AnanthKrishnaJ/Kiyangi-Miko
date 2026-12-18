@@ -6,6 +6,10 @@ A 3D companion for Android and Windows by Ananth. Tap Miko to wave, pat her head
 
 <img src="phone390.png" alt="Talk controls in portrait" width="235"> <img src="seat.png" alt="Miko sitting with a lavender blanket" width="230"> <img src="stand.png" alt="Miko standing" width="230">
 
+**This is the public download repository.** The latest stable Android version is **1.5**. The Windows ZIP above is the existing portable build, without the new updater.
+
+**Support the developer:** Follow [@kiyanagi.miko on Instagram](https://www.instagram.com/kiyanagi.miko/) for new Miko posts.
+
 ## Android 1.5
 
 **Talk** has six conversations and three different replies per topic. Try **Miss me?**, **You’re cute**, **Tea time**, **Study with me**, **Let’s play** and **I’m tired**. Try three quick taps for a pout, hold still for a shy response, or pat Miko’s head for one of four reactions. This version includes 51 prerecorded clips in Japanese.
@@ -35,6 +39,10 @@ Install the APK on Android 8 or newer with WebGL 2 and an up-to-date Android Sys
 ## Windows
 
 Extract the entire ZIP, then start Miko.exe. Drag to move, scroll to resize, click to wave and right-click for actions or Quit. This is the earlier Windows release with 12 clips. Window docking, the new seated pose and automatic update downloads are Android features.
+
+## Preview and release updates
+
+Android 1.6 is still a separate test build. It does not replace the Android 1.5 installation and is not part of the automatic update feed. Source changes are not app updates. Android begins offering a new version only when a compatible signed stable release is published. The Windows updater is not included in the currently downloadable Windows ZIP.
 
 ## Credits and verification
 
