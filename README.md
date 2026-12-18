@@ -12,6 +12,8 @@ A 3D companion for Android and Windows by Ananth. Tap Miko to wave, pat her head
 
 ## Voice preview 1.7
 
+[**1.7 preview downloads**](https://github.com/AnanthKrishnaJ/Kiyangi-Miko/releases/tag/v1.7.0-voice-preview) · [Android APK](https://github.com/AnanthKrishnaJ/Kiyangi-Miko/releases/download/v1.7.0-voice-preview/Kiyanagi-Miko-1.7-Preview.apk) · [Android ZIP](https://github.com/AnanthKrishnaJ/Kiyangi-Miko/releases/download/v1.7.0-voice-preview/Kiyanagi-Miko-Android-1.7-Preview.zip) · [Windows x64 ZIP](https://github.com/AnanthKrishnaJ/Kiyangi-Miko/releases/download/v1.7.0-voice-preview/Kiyanagi-Miko-Windows-1.7-Preview.zip)
+
 [Listen to 108 new Japanese replies](VOICES.md) with English captions. Miko now has 159 prerecorded clips. Choose **Talk → More replies** on Android or **Voice topics** in the Windows right-click menu. Try each topic six times. The Android overlay also cycles through eight lines per supported app for Discord, Instagram, YouTube and X.
 
 The preview installs separately from stable and shares the Motion preview package. Automatic updates are disabled for this preview.
