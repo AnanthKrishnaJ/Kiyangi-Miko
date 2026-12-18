@@ -1,0 +1,20 @@
+name: Package Kiyangi Miko 1.4
+on:
+  push:
+    branches: [packages]
+    paths: ['.github/workflows/package.yml']
+permissions:
+  contents: write
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 assemble.py
+      - name: Attach verified packages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.4.0 --target main --title "Kiyangi Miko 1.4 • Android" --notes "Seated pose, floating controls, optional window docking and signed update downloads on Android. Includes the earlier Windows companion. Voice credit — VOICEVOX:四国めたん. Model by Ananth." Kiyangi-Miko-1.4.apk Kiyangi-Miko-Android-1.4.zip Miko-Voice-Windows.zip
